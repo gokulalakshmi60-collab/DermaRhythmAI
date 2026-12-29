@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="195dp"
+    android:height="158dp"
+    android:viewportWidth="260"
+    android:viewportHeight="210">
+
+    <!-- Soft organic pastel backdrop blob -->
+    <path
+        android:fillColor="#E9C7BE"
+        android:fillAlpha="0.55"
+        android:pathData="M45,105 C40,55 82,22 135,26 C188,30 226,64 218,116 C210,168 170,188 122,188 C74,188 50,152 45,105 Z" />
+
+    <!-- Ivory aqua glow accent behind characters -->
+    <path
+        android:fillColor="#9BF4ED"
+        android:fillAlpha="0.55"
+        android:pathData="M82,110 A48,48 0 1,1 178,110 A48,48 0 1,1 82,110 Z" />
+
+    <!-- Botanical leaf spray left -->
+    <path
+        android:fillColor="#9BABBE"
+        android:fillAlpha="0.7"
+        android:pathData="M42,150 C22,136 18,116 32,102 C46,114 48,132 42,150 Z" />
+    <path
+        android:fillColor="#76C4C7"
+        android:fillAlpha="0.7"
+        android:pathData="M46,158 C30,154 20,144 18,128 C34,132 44,142 46,158 Z" />
+
+    <!-- Botanical leaf spray right -->
+    <path
+        android:fillColor="#9BABBE"
+        android:fillAlpha="0.7"
+        android:pathData="M214,146 C234,132 238,112 224,98 C210,110 208,128 214,146 Z" />
+    <path
+        android:fillColor="#76C4C7"
+        android:fillAlpha="0.7"
+        android:pathData="M210,154 C226,150 236,140 238,124 C222,128 212,138 210,154 Z" />
+
+    <!-- Ground shadow -->
+    <path
+        android:fillColor="#C0755A"
+        android:fillAlpha="0.16"
+        android:pathData="M62,175 A68,10 0 1,1 198,175 A68,10 0 1,1 62,175 Z" />
+
+    <!-- Girl: flowing cocoa hair back -->
+    <path
+        android:fillColor="#5B3E32"
+        android:pathData="M72,96 C70,64 90,46 112,48 C134,50 148,68 148,96 C148,124 142,140 132,144 L86,144 C76,140 72,122 72,96 Z" />
+
+    <!-- Girl: cute terracotta sweater shoulders -->
+    <path
+        android:fillColor="#C0755A"
+        android:pathData="M74,174 C76,144 92,130 110,130 C128,130 144,144 146,174 Z" />
+    <!-- Cream collar -->
+    <path
+        android:fillColor="#FCE7DA"
+        android:pathData="M98,131 C104,140 116,140 122,131 L118,128 L102,128 Z" />
+
+    <!-- Girl: neck -->
+    <path
+        android:fillColor="#F9DEC9"
+        android:pathData="M103,118 L117,118 L117,132 L103,132 Z" />
+
+    <!-- Girl: face -->
+    <path
+        android:fillColor="#FCE7DA"
+        android:pathData="M85,92 C85,72 96,60 110,60 C124,60 135,72 135,92 C135,112 124,124 110,124 C96,124 85,112 85,92 Z" />
+
+    <!-- Girl: bangs -->
+    <path
+        android:fillColor="#5B3E32"
+        android:pathData="M84,86 C86,62 98,52 114,53 C128,54 136,68 136,86 C126,74 118,70 110,76 C102,68 92,72 84,86 Z" />
+
+    <!-- Girl: hair bun -->
+    <path
+        android:fillColor="#5B3E32"
+        android:pathData="M96,46 A14,12 0 1,1 124,46 A14,12 0 1,1 96,46 Z" />
+    <!-- Cute hair bow / leaf clip -->
+    <path
+        android:fillColor="#9BF4ED"
+        android:strokeColor="#5B3E32"
+        android:strokeWidth="1.2"
+        android:pathData="M121,54 C127,47 134,47 136,52 C130,58 124,59 121,54 Z" />
+
+    <!-- Girl: rosy blush cheeks -->
+    <path
+        android:fillColor="#E99A8E"
+        android:fillAlpha="0.55"
+        android:pathData="M89,102 A7,4.5 0 1,1 103,102 A7,4.5 0 1,1 89,102 Z" />
+    <path
+        android:fillColor="#E99A8E"
+        android:fillAlpha="0.55"
+        android:pathData="M117,102 A7,4.5 0 1,1 131,102 A7,4.5 0 1,1 117,102 Z" />
+
+    <!-- Girl: happy closed eyes -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#5B3E32"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M94,95 Q99,90 104,95" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#5B3E32"
+        android:strokeWidth="2.4"
+        android:strokeLineCap="round"
+        android:pathData="M116,95 Q121,90 126,95" />
+
+    <!-- Girl: gentle smile -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#5B3E32"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M104,108 Q110,114 116,108" />
+
+    <!-- Cute Cat tail -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#C0755A"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:pathData="M188,166 C204,160 206,140 194,134" />
+
+    <!-- Cute Cat body -->
+    <path
+        android:fillColor="#FFFDF9"
+        android:strokeColor="#5B3E32"
+        android:strokeWidth="2.2"
+        android:pathData="M150,174 C148,148 156,134 170,134 C184,134 192,148 190,174 Z" />
+
+    <!-- Cute Cat terracotta spot -->
+    <path
+        android:fillColor="#E9C7BE"
+        android:pathData="M174,146 C182,148 187,156 186,164 C178,164 172,156 174,146 Z" />
+
+    <!-- Cute Cat ears -->
+    <path
+        android:fillColor="#FFFDF9"
+        android:strokeColor="#5B3E32"
+        android:strokeWidth="2.2"
+        android:strokeLineJoin="round"
+        android:pathData="M152,126 L154,106 L166,118 Z" />
+    <path
+        android:fillColor="#E9C7BE"
+        android:pathData="M155,123 L156,112 L163,119 Z" />
+
+    <path
+        android:fillColor="#FFFDF9"
+        android:strokeColor="#5B3E32"
+        android:strokeWidth="2.2"
+        android:strokeLineJoin="round"
+        android:pathData="M188,126 L186,106 L174,118 Z" />
+    <path
+        android:fillColor="#E9C7BE"
+        android:pathData="M185,123 L184,112 L177,119 Z" />
+
+    <!-- Cute Cat head -->
+    <path
+        android:fillColor="#FFFDF9"
+        android:strokeColor="#5B3E32"
+        android:strokeWidth="2.2"
+        android:pathData="M148,132 C148,118 158,112 170,112 C182,112 192,118 192,132 C192,144 182,148 170,148 C158,148 148,144 148,132 Z" />
+
+    <!-- Cat blush cheeks -->
+    <path
+        android:fillColor="#E99A8E"
+        android:fillAlpha="0.6"
+        android:pathData="M153,136 A4.5,3 0 1,1 162,136 A4.5,3 0 1,1 153,136 Z" />
+    <path
+        android:fillColor="#E99A8E"
+        android:fillAlpha="0.6"
+        android:pathData="M178,136 A4.5,3 0 1,1 187,136 A4.5,3 0 1,1 178,136 Z" />
+
+    <!-- Cat eyes -->
+    <path
+        android:fillColor="#5B3E32"
+        android:pathData="M159,130 A2.5,2.8 0 1,1 164,130 A2.5,2.8 0 1,1 159,130 Z" />
+    <path
+        android:fillColor="#5B3E32"
+        android:pathData="M176,130 A2.5,2.8 0 1,1 181,130 A2.5,2.8 0 1,1 176,130 Z" />
+
+    <!-- Cat nose & smile -->
+    <path
+        android:fillColor="#C0755A"
+        android:pathData="M168,134 L172,134 L170,137 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#5B3E32"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:pathData="M165,139 Q168,142 170,138 Q172,142 175,139" />
+
+    <!-- Cat collar -->
+    <path
+        android:fillColor="#9BF4ED"
+        android:strokeColor="#5B3E32"
+        android:strokeWidth="1.4"
+        android:pathData="M156,147 Q170,152 184,147 L184,151 Q170,156 156,151 Z" />
+    <path
+        android:fillColor="#C0755A"
+        android:pathData="M167,152 A3,3 0 1,1 173,152 A3,3 0 1,1 167,152 Z" />
+
+    <!-- Floating sparkles -->
+    <path
+        android:fillColor="#C0755A"
+        android:pathData="M56,56 L58.2,61.8 L64,64 L58.2,66.2 L56,72 L53.8,66.2 L48,64 L53.8,61.8 Z" />
+    <path
+        android:fillColor="#76C4C7"
+        android:pathData="M196,52 L198,56.8 L202.8,58.8 L198,60.8 L196,65.6 L194,60.8 L189.2,58.8 L194,56.8 Z" />
+    <path
+        android:fillColor="#C0755A"
+        android:pathData="M166,76 L167.4,79.6 L171,81 L167.4,82.4 L166,86 L164.6,82.4 L161,81 L164.6,79.6 Z" />
+</vector>

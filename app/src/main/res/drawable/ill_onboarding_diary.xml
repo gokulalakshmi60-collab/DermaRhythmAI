@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="195dp"
+    android:height="180dp"
+    android:viewportWidth="260"
+    android:viewportHeight="240">
+
+    <!-- Pastel backdrop blob -->
+    <path
+        android:fillColor="#E4D5F7"
+        android:fillAlpha="0.58"
+        android:pathData="M34,122 C28,64 78,24 134,26 C194,28 232,70 226,126 C220,184 176,210 122,208 C72,206 40,178 34,122 Z" />
+
+    <!-- Soft leaf spray behind diary -->
+    <path
+        android:fillColor="#9BF4ED"
+        android:fillAlpha="0.7"
+        android:pathData="M52,162 C32,140 28,116 44,98 C58,116 60,140 52,162 Z" />
+    <path
+        android:fillColor="#76C4C7"
+        android:fillAlpha="0.7"
+        android:pathData="M208,162 C228,140 232,116 216,98 C202,116 200,140 208,162 Z" />
+
+    <!-- Diary book cover -->
+    <path
+        android:fillColor="#FFFDF9"
+        android:strokeColor="#5B3E32"
+        android:strokeWidth="2.8"
+        android:pathData="M78,52 L178,52 C188,52 196,60 196,70 L196,178 C196,188 188,196 178,196 L78,196 C70,196 64,190 64,182 L64,66 C64,58 70,52 78,52 Z" />
+
+    <!-- Terracotta spine -->
+    <path
+        android:fillColor="#C0755A"
+        android:pathData="M78,52 L88,52 L88,196 L78,196 C70,196 64,190 64,182 L64,66 C64,58 70,52 78,52 Z" />
+
+    <!-- Bookmark ribbon -->
+    <path
+        android:fillColor="#E9C7BE"
+        android:pathData="M158,52 L174,52 L174,98 L166,90 L158,98 Z" />
+
+    <!-- Decorative lines on cover -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#E9C7BE"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M106,158 L174,158" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#E9C7BE"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M116,170 L164,170" />
+
+    <!-- Center Padlock (Private diary!) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#5B3E32"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:pathData="M126,112 L126,102 A14,14 0 0,1 154,102 L154,112" />
+    <path
+        android:fillColor="#9BF4ED"
+        android:strokeColor="#5B3E32"
+        android:strokeWidth="2.6"
+        android:pathData="M120,112 L160,112 C164,112 167,115 167,119 L167,140 C167,144 164,147 160,147 L120,147 C116,147 113,144 113,140 L113,119 C113,115 116,112 120,112 Z" />
+    <path
+        android:fillColor="#5B3E32"
+        android:pathData="M137,127 A3,3 0 1,1 143,127 A3,3 0 1,1 137,127 Z" />
+    <path
+        android:fillColor="#5B3E32"
+        android:pathData="M138.5,129 L141.5,129 L141.5,137 L138.5,137 Z" />
+
+    <!-- Cute Sparkles -->
+    <path
+        android:fillColor="#C0755A"
+        android:pathData="M196,42 L198,47 L203,49 L198,51 L196,56 L194,51 L189,49 L194,47 Z" />
+    <path
+        android:fillColor="#C0755A"
+        android:pathData="M54,68 L55.8,72.4 L60.2,74.2 L55.8,76 L54,80.4 L52.2,76 L47.8,74.2 L52.2,72.4 Z" />
+</vector>

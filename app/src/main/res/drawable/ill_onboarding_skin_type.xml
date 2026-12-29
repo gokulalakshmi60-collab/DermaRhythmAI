@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="195dp"
+    android:height="180dp"
+    android:viewportWidth="260"
+    android:viewportHeight="240">
+
+    <!-- Pastel backdrop blob -->
+    <path
+        android:fillColor="#9BF4ED"
+        android:fillAlpha="0.45"
+        android:pathData="M34,122 C28,62 76,24 134,26 C194,28 232,70 226,126 C220,184 176,210 124,208 C72,206 40,178 34,122 Z" />
+
+    <!-- Blush circle accent -->
+    <path
+        android:fillColor="#E9C7BE"
+        android:fillAlpha="0.65"
+        android:pathData="M78,120 A54,54 0 1,1 186,120 A54,54 0 1,1 78,120 Z" />
+
+    <!-- Mirror frame / skincare compact -->
+    <path
+        android:fillColor="#FFFDF9"
+        android:strokeColor="#5B3E32"
+        android:strokeWidth="3"
+        android:pathData="M82,118 A48,48 0 1,1 178,118 A48,48 0 1,1 82,118 Z" />
+
+    <!-- Mirror inner soft face -->
+    <path
+        android:fillColor="#FCE7DA"
+        android:pathData="M104,116 C104,96 115,86 130,86 C145,86 156,96 156,116 C156,136 145,148 130,148 C115,148 104,136 104,116 Z" />
+
+    <!-- Face hair arc -->
+    <path
+        android:fillColor="#5B3E32"
+        android:pathData="M102,112 C104,88 116,78 132,78 C148,78 158,90 158,112 C148,96 136,92 130,98 C122,90 112,96 102,112 Z" />
+
+    <!-- Cheeks & smile -->
+    <path
+        android:fillColor="#E99A8E"
+        android:fillAlpha="0.55"
+        android:pathData="M109,124 A6,4 0 1,1 121,124 A6,4 0 1,1 109,124 Z" />
+    <path
+        android:fillColor="#E99A8E"
+        android:fillAlpha="0.55"
+        android:pathData="M139,124 A6,4 0 1,1 151,124 A6,4 0 1,1 139,124 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#5B3E32"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M114,117 Q119,112 124,117" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#5B3E32"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M136,117 Q141,112 146,117" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#5B3E32"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M124,132 Q130,138 136,132" />
+
+    <!-- Floating skin droplets / badges -->
+    <path
+        android:fillColor="#76C4C7"
+        android:strokeColor="#5B3E32"
+        android:strokeWidth="1.6"
+        android:pathData="M62,76 C62,76 50,92 50,100 A12,12 0 1,0 74,100 C74,92 62,76 62,76 Z" />
+
+    <path
+        android:fillColor="#C0755A"
+        android:strokeColor="#5B3E32"
+        android:strokeWidth="1.6"
+        android:pathData="M198,86 C206,72 218,70 222,82 C214,94 204,96 198,86 Z" />
+
+    <!-- Magnifying handle -->
+    <path
+        android:fillColor="#C0755A"
+        android:strokeColor="#5B3E32"
+        android:strokeWidth="2.2"
+        android:strokeLineJoin="round"
+        android:pathData="M166,154 L196,184 C200,188 194,196 188,192 L158,162 Z" />
+
+    <!-- Cute sitting mini cat on bottom left -->
+    <path
+        android:fillColor="#FFFDF9"
+        android:strokeColor="#5B3E32"
+        android:strokeWidth="2"
+        android:pathData="M56,196 C54,174 62,164 74,164 C86,164 94,174 92,196 Z" />
+    <path
+        android:fillColor="#FFFDF9"
+        android:strokeColor="#5B3E32"
+        android:strokeWidth="2"
+        android:pathData="M58,166 L60,152 L70,160 Z" />
+    <path
+        android:fillColor="#FFFDF9"
+        android:strokeColor="#5B3E32"
+        android:strokeWidth="2"
+        android:pathData="M90,166 L88,152 L78,160 Z" />
+    <path
+        android:fillColor="#5B3E32"
+        android:pathData="M65,174 A2,2 0 1,1 69,174 A2,2 0 1,1 65,174 Z" />
+    <path
+        android:fillColor="#5B3E32"
+        android:pathData="M79,174 A2,2 0 1,1 83,174 A2,2 0 1,1 79,174 Z" />
+
+    <!-- Sparkles -->
+    <path
+        android:fillColor="#C0755A"
+        android:pathData="M188,48 L190,53 L195,55 L190,57 L188,62 L186,57 L181,55 L186,53 Z" />
+    <path
+        android:fillColor="#C0755A"
+        android:pathData="M66,46 L67.6,50 L71.6,51.6 L67.6,53.2 L66,57.2 L64.4,53.2 L60.4,51.6 L64.4,50 Z" />
+</vector>
